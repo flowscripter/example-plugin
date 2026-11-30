@@ -6,7 +6,7 @@
 [![docs](https://raw.githubusercontent.com/flowscripter/example-plugin/badges/docs.svg)](https://flowscripter.github.io/example-plugin/index.html)
 [![license](https://raw.githubusercontent.com/flowscripter/example-plugin/badges/license.svg)](https://github.com/flowscripter/example-plugin/blob/main/LICENSE)
 
-> Example plugin for the
+> Example plugin for
 > [dynamic-plugin-framework](https://github.com/flowscripter/dynamic-plugin-framework)
 
 ## Bundled Bun Module Usage
