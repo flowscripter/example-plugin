@@ -1,6 +1,6 @@
 {
   "name": "@flowscripter/example-plugin",
-  "version": "1.3.42",
+  "version": "1.3.43",
   "description": "Example plugin for dynamic-plugin-framework",
   "keywords": [
     "bun",
