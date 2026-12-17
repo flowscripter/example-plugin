@@ -8,7 +8,7 @@
         "@flowscripter/example-plugin-api": "^1.3.37",
       },
       "devDependencies": {
-        "@flowscripter/dynamic-plugin-framework": "^2.3.13",
+        "@flowscripter/dynamic-plugin-framework": "^2.4.0",
         "@types/bun": "^1.4.5",
         "oxfmt": "0.83.0",
         "oxlint": "1.98.0",
@@ -20,7 +20,7 @@
     },
   },
   "packages": {
-    "@flowscripter/dynamic-plugin-framework": ["@flowscripter/dynamic-plugin-framework@2.3.13", "", { "dependencies": { "semver": "^7.8.6" }, "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-Iu8rfsCWDt4P4gKoWZKR4uSKlxK8qDqibNK/tn/PKnAREFwD8J+2cj+QJ09jDhFboTcQ2p2dFKskewau4RNmdw=="],
+    "@flowscripter/dynamic-plugin-framework": ["@flowscripter/dynamic-plugin-framework@2.4.0", "", { "dependencies": { "semver": "^7.8.6" }, "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-pPkStU12hPBHNOxGmlcW+sKYZPTXNwFCv5Qxe9afMS1xujHoDjw2Dd8ytrwFAB74hoC+whoIlyEufDGjXTdRCQ=="],
 
     "@flowscripter/example-plugin-api": ["@flowscripter/example-plugin-api@1.3.37", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-H+yhiBWa0p0TsSmRqrOQIY8rZOlbtYEc0bxktVScSavAlZAi00IMpHmsXfSMDKTQg2pqPL035S1fhMoCrqMv+Q=="],
 
