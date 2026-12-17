@@ -34,7 +34,7 @@
     "@flowscripter/example-plugin-api": "^1.3.37"
   },
   "devDependencies": {
-    "@flowscripter/dynamic-plugin-framework": "^2.3.13",
+    "@flowscripter/dynamic-plugin-framework": "^2.4.0",
     "@types/bun": "^1.4.5",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0"
