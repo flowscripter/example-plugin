@@ -19,10 +19,13 @@ bun test
 bun build index.ts --outdir ./dist --entry-naming bundle.js --minify
 
 # Format
-bunx oxfmt
+bun fmt
 
-# Lint
-bunx oxlint index.ts src/ tests/
+# Format check
+bun fmt --check
+
+# Lint (warnings fail the check)
+bun lint --max-warnings=0 index.ts src/ tests/
 
 # Generate HTML API Documentation
 bunx typedoc --readme none index.ts
