@@ -1,4 +1,7 @@
-import { EXTENSION_POINT_1, type ExtensionPoint1 } from "@flowscripter/example-plugin-api";
+import {
+  EXTENSION_POINT_1,
+  type ExtensionPoint1,
+} from "@flowscripter/example-plugin-api";
 import type {
   ExtensionDescriptor,
   ExtensionFactory,
